@@ -44,3 +44,21 @@ a{color:#e8cf8a}.hero img{border:3px solid #8a6d1f}
 .play-badge{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.65);color:#d4af37;border:2px solid #d4af37;border-radius:50%;width:52px;height:52px;line-height:48px;text-align:center;font-size:20px}
 .video-label{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.78);color:#f3e9d2;font-weight:700;font-size:14px;padding:8px 10px}
 @media(max-width:600px){.video-grid{grid-template-columns:repeat(2,1fr)}.social-actions .button{flex:1 1 100%;text-align:center}}
+
+/* White website, keep gold */
+:root{color-scheme:light}
+body{background:#fff;color:#1a1a1a}
+header{background:#fff;border-bottom:2px solid #b8860b}
+.logo{color:#8a6d1f}.tagline{color:#5c4a16}
+nav{background:#fff;border-top:1px solid #d4af37}nav a{color:#5c4a16}nav a:hover{color:#111;background:#f7ead0}
+h1,h2,h3{color:#8a6d1f}
+.pill{background:#fff8e6;color:#8a6d1f;border:1px solid #b8860b}
+.button{background:linear-gradient(180deg,#d4af37,#b8860b);color:#111;border:1px solid #8a6d1f}
+.outline{background:#fff;color:#8a6d1f;border:1px solid #b8860b}
+.card{background:#fff;border:1px solid #e3cf9a;color:#1a1a1a;box-shadow:0 2px 10px rgba(138,109,31,.12)}
+.price{color:#8a6d1f}.group-title{border-bottom-color:#b8860b;color:#8a6d1f}
+.payment-box{background:#fffdf5;border-color:#e3cf9a;border-left-color:#b8860b}
+.youtube-section{background:#fff;border-top-color:#b8860b}
+footer{background:#fff;border-top:2px solid #b8860b;color:#5c4a16}
+a{color:#8a6d1f}.hero img{border:3px solid #d4af37}
+.video-card{border:2px solid #b8860b}
