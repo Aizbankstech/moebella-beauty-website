@@ -53,9 +53,9 @@ serviceGroups.forEach(function(group){
   grid.appendChild(row);
 });
 
-// Mobile menu button
+/* Professional menu side panel */ const menuButton = document.getElementById("menuButton"); const mainMenu = document.getElementById("mainMenu"); const menuClose = document.getElementById("menuClose"); const menuBackdrop = document.getElementById("menuBackdrop"); function setMenu(open) {   mainMenu.classList.toggle("open", open);   menuButton.setAttribute("aria-expanded", open ? "true" : "false");   menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");   if (menuBackdrop) menuBackdrop.hidden = !open;   document.body.classList.toggle("menu-open", open); } if (menuClose) menuClose.addEventListener("click", function () { setMenu(false); menuButton.focus(); }); if (menuBackdrop) menuBackdrop.addEventListener("click", function () { setMenu(false); }); mainMenu.querySelectorAll("a").forEach(function (link) { link.addEventListener("click", function () { setMenu(false); }); }); document.addEventListener("keydown", function (event) { if (event.key === "Escape") setMenu(false); }); window.addEventListener("resize", function () { if (window.innerWidth > 980) setMenu(false); });
 document.getElementById("menuButton").addEventListener("click", function(){
-  document.getElementById("mainMenu").classList.toggle("open");
+  setMenu(!mainMenu.classList.contains("open"));
 });
 
 // Open now check, 9am to 8pm every day
